@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Azure Mart | Buy Nothing, Feel Great</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ticker"><div class="ticker-inner">
+  FREE SHIPPING on everything that never ships ✦ 100% money-back guarantee on money you never paid ✦ Rated 4.9 stars by our CEO's mom ✦ Sale ends never ✦ Now hiring: nobody ✦
+  FREE SHIPPING on everything that never ships ✦ 100% money-back guarantee on money you never paid ✦ Rated 4.9 stars by our CEO's mom ✦ Sale ends never ✦ Now hiring: nobody ✦
+</div></div>
+<header>
+  <nav>
+    <div class="logo"><a href="#top">Azure<span>Mart</span></a></div>
+    <form class="search" id="searchForm">
+      <select id="catSelect"><option value="all">All</option></select>
+      <input id="searchInput" type="search" placeholder="Search for stuff you don't need" aria-label="Search products">
+      <button type="submit" aria-label="Search">&#128269;</button>
+    </form>
+    <button class="cart-btn" id="cartBtn">&#128722; Cart <b id="cartCount">0</b></button>
+  </nav>
+  <div class="cats" id="cats"></div>
+</header>
+<main id="top">
+  <section class="hero">
+    <div>
+      <h3>Welcome to <span>Azure Mart</span></h3>
+      <h2>Everything you never needed, delivered to nowhere</h2>
+      <p>Add things to your cart. Check out. Receive nothing. It's the perfect store.</p>
+      <a class="btn-primary" href="#products">Shop deals</a>
+    </div>
+  </section>
+  <section class="section" id="products">
+    <div class="row-head"><h2 class="title" id="gridTitle">Today's Deals</h2>
+      <select id="sortSelect"><option value="def">Featured</option><option value="lo">Price: low to high</option><option value="hi">Price: high to low</option><option value="rate">Top rated</option></select>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>Nothing found. Much like our customer service.</p>
+  </section>
+</main>
+<footer>Azure Mart. All products are fake. All savings are real.</footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Cart">
+  <div class="drawer-head"><h2>Your Cart</h2><button id="closeCart" aria-label="Close">&times;</button></div>
+  <div id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total"><span>Total</span><b id="cartTotal">$0.00</b></div>
+    <button class="btn-primary full" id="checkoutBtn">Checkout</button>
+    <button class="btn-secondary full" id="clearBtn">Clear cart</button>
+  </div>
+</aside>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" id="modalBox"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
